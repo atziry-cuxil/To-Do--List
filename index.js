@@ -8,7 +8,7 @@ btn.addEventListener('click', (event) => {
     //Construir todo el div 
     //Dibujando div de tarjeta
     let div = document.createElement('div')
-    div.className = "d-flex w-50 justify-content-between align-items-baseline border-bottom  border-warning-subtle p-2"
+    div.className = "d-flex w-50 justify-content-between align-items-baseline border-bottom border-warning-subtle p-2"
     //Dibujando checkbox
     let checkbox = document.createElement('input')
     checkbox.setAttribute('type', 'checkbox')
