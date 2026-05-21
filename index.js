@@ -1,13 +1,17 @@
-//localStorage.getItem() //Me permite Traer la informacion
-
-//JSON.parse(localStorage.getItem('data') )//Traerlo a su forma original
+//localStore: es una palabra clave de JavaScript s
+//localStorage.getItem() Me permite Traer la informacion
+//localStorage.setItem() Me permte Ingresar informacion
+//JSON (JavaScript Object Notation)
+//Parse: Trae el elemento en su forma original
+//stringify: manda el elemento con oun string
+//Date.now() :genera un id automatico.
 
 let data = []
 
-if (JSON.parse(localStorage.getItem('data'))){ //Traemos la informacion a la clave data
+if (JSON.parse(localStorage.getItem('data'))) { //Traemos la informacion con la  clave data
     data = JSON.parse(localStorage.getItem('data'))
-}else {
-    localStorage.setItem('data',JSON.stringify([])) //Me premite Ingresar informacion
+} else {
+    localStorage.setItem('data', JSON.stringify([]))
 }
 
 let input = document.querySelector('#inputTarea')
@@ -86,10 +90,11 @@ tareas.addEventListener('click', (event) => {
         } else {
             event.target.nextSibling.classList.remove('text-decoration-line-through')
         }
-    } else if (event.target.classList.contains('eliminar')){
+    } else if (event.target.classList.contains('eliminar')) {
         event.target.parentElement.remove();
         data = data.filter(item => item.id != event.target.id)
     }
 })
 dibujarTodo()
-
+//target: Propiedad de event. Event es un objeto que se crea a la hora de hacer click en EventListener y se pasa como parametro 
+// de la funcion (Devuelve las propiedades, o lo que le indiquemos)
